@@ -1,0 +1,58 @@
+body {
+  background-color: #333;
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-box {
+  background-color: #222020;
+  padding: 30px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid white;
+  color: rgb(255, 255, 255);
+}
+
+textarea {
+  height: 60px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  background-color: #2196F3;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3px;
+}
+
+.cancel-btn {
+  background-color: white;
+  color: #333;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3px;
+}
